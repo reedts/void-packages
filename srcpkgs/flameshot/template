@@ -1,6 +1,6 @@
 # Template file for 'flameshot'
 pkgname=flameshot
-version=14.0.0
+version=15.0.0
 revision=1
 build_style=cmake
 configure_args="-DENABLE_IMGUR=$(vopt_if imgur ON OFF) -DUSE_WAYLAND_CLIPBOARD=1 -DDISABLE_UPDATE_CHECKER=1 -DUSE_BUNDLED_KDSINGLEAPPLICATION=OFF"
@@ -12,7 +12,7 @@ maintainer="Orphaned <orphan@voidlinux.org>"
 license="GPL-3.0-or-later"
 homepage="https://github.com/flameshot-org/flameshot"
 distfiles="https://github.com/flameshot-org/flameshot/archive/refs/tags/v${version}.tar.gz"
-checksum=810c399f3b9fbfd72e24e61417ede24243925f9c0d03040a8aba0d4866676d93
+checksum=9e38bb699a152873e9ccc4b9a54b06baa16762298444aff8c72f218a7741e146
 
 build_options="imgur"
 desc_option_imgur="Enable Imgur Uploader"
